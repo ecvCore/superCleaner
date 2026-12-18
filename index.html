@@ -1,31 +1,153 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hello World</title>
+<title>Super Cleaner — Free Up Space on Your iPhone</title>
+<meta name="description" content="Super Cleaner finds duplicate photos, screenshots and large videos, helping you free up storage on your iPhone in seconds. All processing happens on your device.">
 <style>
-  html, body {
-    margin: 0;
-    padding: 0;
-    height: 100%;
+  :root{
+    --bg:#0b0d10;
+    --card:#15181d;
+    --line:#242a32;
+    --text:#f2f4f7;
+    --muted:#98a2b3;
+    --accent:#3ddc97;
+    --accent-dim:rgba(61,220,151,.12);
   }
-  body {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #111;
-    color: #fff;
-    font-family: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
   }
-  h1 {
-    font-size: 42px;
-    font-weight: 600;
-    letter-spacing: 1px;
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  header{padding:72px 0 56px;text-align:center}
+  .icon{
+    width:104px;height:104px;margin:0 auto 28px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .icon img{width:100%;height:100%;object-fit:contain;display:block}
+  h1{font-size:40px;line-height:1.2;letter-spacing:-.5px;margin-bottom:14px}
+  .tagline{color:var(--muted);font-size:18px;max-width:560px;margin:0 auto}
+  .badge{
+    display:inline-block;margin-top:24px;padding:6px 14px;border-radius:999px;
+    background:var(--accent-dim);color:var(--accent);
+    font-size:13px;letter-spacing:.4px;
+  }
+  section{padding:8px 0 48px}
+  h2{font-size:22px;margin-bottom:20px;letter-spacing:-.2px}
+  .grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;
+  }
+  .card h3{font-size:16px;margin-bottom:8px}
+  .card p{font-size:14.5px;color:var(--muted)}
+  .privacy-note{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:24px;font-size:15px;color:var(--muted);
+  }
+  .privacy-note strong{color:var(--text)}
+  .links{
+    display:flex;flex-wrap:wrap;gap:14px;margin-top:8px;
+  }
+  .link-card{
+    flex:1 1 260px;display:block;text-decoration:none;color:inherit;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:18px 20px;transition:border-color .18s ease,transform .18s ease;
+  }
+  .link-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .link-card .t{font-size:15px;font-weight:600;margin-bottom:4px}
+  .link-card .d{font-size:13px;color:var(--muted)}
+  footer{
+    border-top:1px solid var(--line);margin-top:24px;padding:28px 0 48px;
+    font-size:13px;color:var(--muted);
+  }
+  footer a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+  @media (max-width:560px){
+    header{padding:52px 0 40px}
+    h1{font-size:30px}
+    .tagline{font-size:16px}
   }
 </style>
 </head>
 <body>
-  <h1>Hello World</h1>
+
+<div class="wrap">
+
+  <header>
+    <div class="icon"><img src="icon_white.png" alt="Super Cleaner icon"></div>
+    <h1>Super Cleaner</h1>
+    <p class="tagline">
+      Find duplicate photos, blurred shots, screenshots and oversized videos,
+      then free up storage on your iPhone in a few taps.
+    </p>
+    <span class="badge">100% on-device processing</span>
+  </header>
+
+  <section>
+    <h2>What it does</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Duplicate photos</h3>
+        <p>Groups visually identical shots together so you keep the best one and clear the rest.</p>
+      </div>
+      <div class="card">
+        <h3>Similar &amp; burst shots</h3>
+        <p>Keeps the sharpest frame from a burst or a near-identical set, removes the noise.</p>
+      </div>
+      <div class="card">
+        <h3>Screenshots &amp; blurry shots</h3>
+        <p>One-tap cleanup for screenshots, screen recordings and out-of-focus images.</p>
+      </div>
+      <div class="card">
+        <h3>Large videos</h3>
+        <p>Surfaces the videos eating the most space, with compression options for keeping them.</p>
+      </div>
+      <div class="card">
+        <h3>Live Photo handling</h3>
+        <p>Recognises Live Photos and handles the paired video correctly when compressing or deleting.</p>
+      </div>
+      <div class="card">
+        <h3>Contacts cleanup</h3>
+        <p>Detects duplicate phone numbers and email addresses across your address book.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Your data stays on your device</h2>
+    <div class="privacy-note">
+      <strong>No photo uploads, no server-side scanning, no account required.</strong>
+      All library scanning, hashing and comparison runs locally on your iPhone.
+      We never upload your photos, videos, contacts or calendar data to any server.
+    </div>
+  </section>
+
+  <section>
+    <h2>Legal</h2>
+    <div class="links">
+      <a class="link-card" href="privacyPolicy_en.html">
+        <div class="t">Privacy Policy →</div>
+        <div class="d">What we collect, how it is used, and your rights.</div>
+      </a>
+      <a class="link-card" href="termsofService_en.html">
+        <div class="t">Terms of Use →</div>
+        <div class="d">Licence, subscriptions and acceptable use.</div>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    Questions? Contact us at <a href="mailto:app-care@outlook.com">app-care@outlook.com</a>.
+    <br>© 2026 Super Cleaner. All rights reserved.
+  </footer>
+
+</div>
+
 </body>
 </html>
